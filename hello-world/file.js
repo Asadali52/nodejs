@@ -15,16 +15,16 @@ const fs = require("fs");
 
 
 // Async
-// fs.readFile("./contacts.txt", "utf-8", (err, result) => {
-//     if (err) {
-//         console.log("Error:", err);
-//     } else {
-//         console.log(result);
-//     }
-// })
+fs.readFile("./contacts.txt", "utf-8", (err, result) => {
+    if (err) {
+        console.log("Error:", err);
+    } else {
+        console.log(result);
+    }
+})
 
 
-fs.appendFileSync("./test.txt", `${Date.now() }Hey There\n`);
+// fs.appendFileSync("./test.txt", `${Date.now() }Hey There\n`);
 
 
 // fs.cpSync("./test.txt", "./copy.txt"); // for copy a file
