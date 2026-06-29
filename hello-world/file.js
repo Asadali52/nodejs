@@ -15,13 +15,13 @@ const fs = require("fs");
 
 
 // Async
-fs.readFile("./contacts.txt", "utf-8", (err, result) => {
-    if (err) {
-        console.log("Error:", err);
-    } else {
-        console.log(result);
-    }
-})
+// fs.readFile("./contacts.txt", "utf-8", (err, result) => {
+//     if (err) {
+//         console.log("Error:", err);
+//     } else {
+//         console.log(result);
+//     }
+// })
 
 
 // fs.appendFileSync("./test.txt", `${Date.now() }Hey There\n`);
@@ -29,3 +29,7 @@ fs.readFile("./contacts.txt", "utf-8", (err, result) => {
 
 // fs.cpSync("./test.txt", "./copy.txt"); // for copy a file
 // fs.unlinkSync("./copy.txt"); // for delete the file
+
+
+// for create directory 
+// fs.mkdirSync("my-docs")
